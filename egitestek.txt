@@ -1,0 +1,11 @@
+EgitestNeve:Tipus:Atmero:HoldakSzama:FelfedezesEve:KepUrl
+Merkúr:Kőzetbolygó:4879:0:0:https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mercury_in_true_color.jpg/640px-Mercury_in_true_color.jpg
+Vénusz:Kőzetbolygó:12104:0:0:https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Venus-real_color.jpg/640px-Venus-real_color.jpg
+Föld:Kőzetbolygó:12742:1:0:https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/640px-The_Earth_seen_from_Apollo_17.jpg
+Mars:Kőzetbolygó:6779:2:0:https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/640px-OSIRIS_Mars_true_color.jpg
+Jupiter:Gázóriás:139820:95:0:https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jupiter_and_its_shrunken_Great_Red_Spot.jpg/640px-Jupiter_and_its_shrunken_Great_Red_Spot.jpg
+Szaturnusz:Gázóriás:116460:146:0:https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Saturn_during_Equinox.jpg/640px-Saturn_during_Equinox.jpg
+Uránusz:Jégóriás:50724:28:1781:https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Uranus2.jpg/640px-Uranus2.jpg
+Neptunusz:Jégóriás:49244:16:1846:https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Neptune_-_Voyager_2_%2829347980845%29_flatten_crop.jpg/640px-Neptune_-_Voyager_2_%2829347980845%29_flatten_crop.jpg
+Ganümédész:Hold:5268:0:1610:https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ganymede_g1_true-edit1.jpg/640px-Ganymede_g1_true-edit1.jpg
+Titán:Hold:5149:0:1655:https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Titan_in_true_color.jpg/640px-Titan_in_true_color.jpg
